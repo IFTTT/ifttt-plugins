@@ -35,6 +35,19 @@ Not on either? Any MCP-compatible client can point at the server directly:
 
 The first time the server is used, your browser opens IFTTT's sign-in page. A free account is enough — approve access and you're set.
 
+In [Agent Foundation (`a13n`)](https://a13n.dev/integrations/#ifttt), IFTTT is listed as a built-in remote MCP preset. Save this YAML configuration in **Harness UI** (or add `https://ifttt.com/mcp` as a remote HTTP MCP server with OAuth in **Service Console**):
+
+```yaml
+schema_version: "2"
+kind: mcp_server
+id: mcp-ifttt
+name: IFTTT
+transport:
+  url: https://ifttt.com/mcp
+  oauth:
+    registration: dcr
+```
+
 ## Repository layout
 
 ```
